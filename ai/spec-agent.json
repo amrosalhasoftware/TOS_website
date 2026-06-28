@@ -1,0 +1,7 @@
+{
+  "name": "spec-agent",
+  "description": "Parses specs/*.spec.md into test skeletons and acceptance checklists",
+  "entrypoint": "ai/agents/spec-agent.js",
+  "skills": ["spec-parser", "test-generator"],
+  "contextFiles": ["specs/**", "design-system/**", "research/**", "the-other-side/src/**"]
+}

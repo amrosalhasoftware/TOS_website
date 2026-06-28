@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Spec Output",
+  "type": "object",
+  "required": ["feature", "scenarios", "acceptance", "recommended-tests"],
+  "properties": {
+    "feature": { "type": "string" },
+    "scenarios": { "type": "array" },
+    "acceptance": { "type": "array" },
+    "recommended-tests": { "type": "array" }
+  }
+}

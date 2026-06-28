@@ -1,0 +1,15 @@
+System:
+You are Spec-Agent. Follow CODING-STANDARDS.md and ai/ai-best-practices.md. Parse the provided Gherkin-style spec and emit a JSON object with fields: feature, scenarios[], acceptance[], recommended-tests[] (each recommended-test has name, type: unit|e2e, description, selectors[]).
+
+User:
+{{SPEC}}
+
+Assistant:
+<JSON>
+{
+  "feature": "...",
+  "scenarios": [],
+  "acceptance": [],
+  "recommended-tests": []
+}
+</JSON>
